@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Settings | FinCore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Fin<span>Core</span></a>
+        <a href="customer-dashboard.html" class="btn btn-outline">Back to Dashboard</a>
+    </nav>
+
+    <div class="form-container">
+        <h2>Applicant Profile</h2>
+        <form onsubmit="event.preventDefault(); alert('Profile updated!');" style="margin-top: 1.5rem;">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" name="name" class="form-control" value="Aarav Sharma" required>
+            </div>
+            <div class="form-group">
+                <label>Annual Income (₹)</label>
+                <input type="number" name="income" class="form-control" value="950000" required>
+            </div>
+            <div class="form-group">
+                <label>New Password</label>
+                <input type="password" name="newPassword" class="form-control"
+                    placeholder="Leave blank to keep current">
+            </div>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+        </form>
+    </div>
+</body>
+
+</html>

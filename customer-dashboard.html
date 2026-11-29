@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard | FinCore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Fin<span>Core</span></a>
+        <a href="apply-loan.html" class="btn btn-emerald">+ New Loan</a>
+    </nav>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li><a href="customer-dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="apply-loan.html">Apply for Loan</a></li>
+                <li><a href="emi-calculator.html">EMI Calculator</a></li>
+                <li><a href="track-loan.html">Track Status</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h2 style="margin-bottom: 1.5rem;">Welcome back, Applicant</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h4>Active Loans</h4>
+                    <div class="value">1</div>
+                </div>
+                <div class="stat-card">
+                    <h4>Credit Score</h4>
+                    <div class="value" style="color: var(--emerald);">780</div>
+                </div>
+                <div class="stat-card">
+                    <h4>Next Monthly EMI</h4>
+                    <div class="value">₹10,258</div>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>App ID</th>
+                            <th>Loan Subclass</th>
+                            <th>Amount</th>
+                            <th>Monthly EMI</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>APP-101</td>
+                            <td>HomeLoan</td>
+                            <td>₹5,00,000</td>
+                            <td>₹10,258</td>
+                            <td><span class="pill pill-approved">Approved</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
