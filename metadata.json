@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Loan Core",
+  "description": "Loan processing backend with scrypt authentication, HMAC Bearer sessions, role-based access control, separation of duties, and immutable security audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
